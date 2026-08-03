@@ -1,0 +1,36 @@
+# ---- heavy data (rebuilt via step1->step2->step3, not committed) ----
+master_final/
+Dataset/
+step1_remapped/
+step2_autolabeled/
+modified-dataset/
+GARBAGE CLASSIFICATION/
+1-Cardboard/
+2-Food Organics/
+3-Glass/
+4-Metal/
+5-Miscellaneous Trash/
+6-Paper/
+7-Plastic/
+8-Textile Trash/
+9-Vegetation/
+merged_dataset/
+dataset_stratified/
+
+# ---- training outputs / checkpoints ----
+runs/
+*.pt
+
+# ---- logs ----
+*.log
+
+# ---- python env / caches ----
+venv/
+__pycache__/
+*.pyc
+.labels.cache
+*.cache
+
+# ---- OS junk ----
+.DS_Store
+*Zone.Identifier
